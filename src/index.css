@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 20%;
+    
+    /* San José Brand Colors */
+    --primary: 186 100% 50%; /* Cyan */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 320 90% 65%; /* Magenta */
+    --secondary-foreground: 0 0% 100%;
+    --accent: 48 100% 60%; /* Yellow */
+    --accent-foreground: 240 10% 20%;
+    
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 186 100% 50%;
+    --radius: 0.75rem;
+    
+    /* Status Colors */
+    --status-queue: 240 5% 85%; /* Gray for "En cola" */
+    --status-finished: 142 76% 36%; /* Green for "Finalizado" */
+    
+    /* Decorative Colors */
+    --deco-pink: 340 82% 85%;
+    --deco-purple: 280 70% 85%;
+    --deco-yellow: 48 100% 85%;
+    --deco-cyan: 186 100% 85%;
+    --deco-red: 0 100% 85%;
+    
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 10% 20%;
+    --sidebar-primary: 186 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 5% 96%;
+    --sidebar-accent-foreground: 240 10% 20%;
+    --sidebar-border: 240 6% 90%;
+    --sidebar-ring: 186 100% 50%;
+  }
+
+  .dark {
+    --background: 240 10% 10%;
+    --foreground: 0 0% 95%;
+    --card: 240 10% 13%;
+    --card-foreground: 0 0% 95%;
+    --popover: 240 10% 13%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 186 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 320 90% 65%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 48 100% 60%;
+    --accent-foreground: 240 10% 10%;
+    --muted: 240 5% 20%;
+    --muted-foreground: 240 5% 65%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 6% 20%;
+    --input: 240 6% 20%;
+    --ring: 186 100% 50%;
+    --sidebar-background: 240 10% 13%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 186 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 5% 20%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 240 6% 20%;
+    --sidebar-ring: 186 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
